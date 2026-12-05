@@ -14,13 +14,74 @@
   position: absolute;
   width: 100%;
   text-align: center;
-  margin-top: 50px;
+  margin-top: 36px;
   top: 0;
   left: 0;
+  z-index: 100;
   color: white;
-  font-family: 'Courier New', Courier, monospace;
-  font-size: 30px;
-  text-shadow: 0px 0px 20px white;
+  font-family: "Comic Sans MS", "Trebuchet MS", cursive;
+  font-size: clamp(24px, 4vw, 46px);
+  text-shadow: 3px 3px 0 #ef91bd, 0 0 22px rgba(255, 255, 255, 0.9);
+  transform: rotate(-1deg);
+}
+
+.birthday-badge {
+  position: fixed;
+  right: 24px;
+  top: 24px;
+  z-index: 101;
+  width: 112px;
+  height: 112px;
+  display: grid;
+  place-content: center;
+  border: 3px solid #33213f;
+  border-radius: 50%;
+  background: #fff2a8;
+  color: #33213f;
+  text-align: center;
+  font: 900 11px/1.15 "Trebuchet MS", sans-serif;
+  letter-spacing: 1px;
+  transform: rotate(9deg);
+  box-shadow: 5px 5px 0 #33213f;
+}
+
+.birthday-badge strong {
+  color: #e85b9d;
+  font-size: 19px;
+}
+
+.confetti {
+  position: fixed;
+  inset: 0;
+  z-index: 99;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.confetti i {
+  position: absolute;
+  top: -30px;
+  width: 9px;
+  height: 16px;
+  border-radius: 3px;
+  animation: confetti-fall var(--fall) linear var(--delay) infinite;
+  transform: rotate(var(--spin));
+}
+
+@keyframes confetti-fall {
+  to { translate: var(--drift) 110vh; rotate: 720deg; }
+}
+
+@media (max-width: 600px) {
+  .title { margin-top: 24px; }
+  .birthday-badge {
+    right: 12px;
+    top: 70px;
+    width: 82px;
+    height: 82px;
+    font-size: 8px;
+  }
+  .birthday-badge strong { font-size: 14px; }
 }
 
 body {
