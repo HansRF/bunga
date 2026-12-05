@@ -50,6 +50,37 @@
   font-size: 19px;
 }
 
+.back-button {
+  position: fixed;
+  left: 24px;
+  top: 24px;
+  z-index: 102;
+  height: 46px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 2px solid #33213f;
+  border-radius: 999px;
+  background: rgba(255, 250, 252, 0.94);
+  box-shadow: 4px 4px 0 #33213f;
+  color: #33213f;
+  font: 900 14px "Trebuchet MS", sans-serif;
+  text-decoration: none;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.back-button:hover {
+  background: #fff2a8;
+  transform: translateY(-2px);
+  box-shadow: 5px 6px 0 #33213f;
+}
+
+.back-button:active {
+  transform: translateY(2px);
+  box-shadow: 2px 2px 0 #33213f;
+}
+
 .confetti {
   position: fixed;
   inset: 0;
@@ -74,6 +105,13 @@
 
 @media (max-width: 600px) {
   .title { margin-top: 24px; }
+  .back-button {
+    left: 12px;
+    top: 12px;
+    height: 40px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
   .birthday-badge {
     right: 12px;
     top: 70px;

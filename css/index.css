@@ -46,6 +46,7 @@ body {
   width: 138px;
   height: 138px;
   margin: 0 auto 8px;
+  overflow: hidden;
   border-radius: 50%;
   background: #fff1f7;
   box-shadow: 0 0 0 8px #fff, 0 0 0 10px #f8bfd9;
